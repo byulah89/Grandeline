@@ -1,0 +1,1101 @@
+/*메인*/
+main {
+    width: 100%;
+    height: 100vh;
+}
+
+@media(max-width:800px) {
+    main {
+        width: 200%;
+    }
+}
+
+main .swiper-slide img {
+    height: 100vh;
+}
+
+main .swiper-slide .main3bg {
+    background-image: linear-gradient(transparent, #000000);
+    opacity: 0.3;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+main .swiper-slide .text-box {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0);
+    bottom: 40px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .btn:hover {
+    background-color: white;
+    color: #999999;
+}
+
+main .swiper-button-prev {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+main .swiper-button-next {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+main .swiper-pagination-bullet {
+    width: 60px;
+    height: 1px;
+    border-radius: 0;
+    background-color: #666666;
+}
+
+main .swiper-pagination-bullet .swiper-pagination-bullet-active {
+    background-color: #ffffff;
+}
+
+/*섹션 1 newitem*/
+
+.section1 {
+    margin-top: 30px;
+}
+
+.section1 .container {
+    display: flex;
+    padding: 80px 0 80px 20px;
+    gap: 100px;
+}
+
+.section1 .left {
+    width: 300px;
+}
+
+.section1 .section-title {
+    padding: 20px 30px;
+}
+
+.section1 .newlist {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 30px;
+    padding-left: 30px;
+    font-size: 16px;
+    color: #999999;
+}
+
+.section1 .newlist li {
+    cursor: pointer;
+}
+
+.section1 .newlist li.active {
+    color: #666666;
+    font-weight: 900;
+}
+
+.section1 .right {
+    width: calc(100% - 400px);
+    height: 580px;
+}
+
+.section1 .right .item-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section1 .right .item {
+    width: 346px;
+    height: 100%;
+}
+
+.section1 .right .item7 {
+    width: 346px;
+    height: 100%;
+}
+
+.section1 .img-box img {
+    width: 346px;
+    height: 461px;
+    margin-bottom: 20px;
+}
+
+.section1 .img-box .hover {
+    display: none;
+}
+
+.section1 .text-box {
+    padding-left: 10px;
+}
+
+.section1 .text-box h5 {
+    margin-bottom: 5px;
+}
+
+.section1 .text-box .colorbar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.section1 .colorbar .cir {
+    width: 15px;
+    height: 15px;
+    border-radius: 50px;
+}
+
+
+.section1 .item1 .colorbar .cir1 {
+    background-color: #FCE5DF;
+}
+
+.section1 .item1 .colorbar .cir2 {
+    background-color: #EFEDE5;
+}
+
+.section1 .item1 .colorbar .cir3 {
+    background-color: #000000;
+}
+
+.section1 .item1 .colorbar .cir4 {
+    background-color: #AA9C90;
+}
+
+
+.section1 .item2 .colorbar .cir1 {
+    background-color: #E8CDCD;
+}
+
+.section1 .item2 .colorbar .cir2 {
+    background-color: #E8DDCF;
+}
+
+.section1 .item2 .colorbar .cir3 {
+    background-color: #90816D;
+}
+
+.section1 .item3 .colorbar .cir1 {
+    background-color: #DAC1AF;
+}
+
+.section1 .item3 .colorbar .cir2 {
+    background-color: #E8E3D9;
+}
+
+.section1 .item3 .colorbar .cir3 {
+    background-color: #4A3D38;
+}
+
+.section1 .item3 .colorbar .cir4 {
+    background-color: #CCC5D8;
+}
+
+.section1 .item3 .colorbar .cir5 {
+    background-color: #000000;
+}
+
+.section1 .item4 .colorbar .cir1 {
+    background-color: #EEEADE;
+}
+
+.section1 .item4 .colorbar .cir2 {
+    background-color: #AEA999;
+}
+
+.section1 .item4 .colorbar .cir3 {
+    background-color: #BBBABA;
+}
+
+.section1 .item4 .colorbar .cir4 {
+    background-color: #000000;
+}
+
+.section1 .item5 .colorbar .cir1 {
+    background-color: #000000;
+}
+
+.section1 .item5 .colorbar .cir2 {
+    background-color: #4D3C35;
+}
+
+.section1 .item5 .colorbar .cir3 {
+    background-color: #2A2A3F;
+}
+
+.section1 .item6 .colorbar .cir1 {
+    background-color: #000000;
+}
+
+.section1 .item6 .colorbar .cir2 {
+    background-color: #F1EEE5;
+}
+
+.section1 .item6 .colorbar .cir3 {
+    background-color: #D4D1B4;
+}
+
+.section1 .right .item .more_btn {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+}
+
+/*섹션2 카테고리*/
+.section2 {
+    margin-bottom: 30px;
+}
+
+.section2 .container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+
+.section2 .item .bg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.3));
+}
+
+.section2 .item .text-box {
+    width: 100%;
+    height: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -5%);
+    text-align: center;
+}
+
+.section2 .item .text-box h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.section2 .catebtn:hover {
+    background-color: white;
+    color: #999999;
+}
+
+/*섹션3 베스트*/
+.section3 {
+    margin-bottom: 30px;
+}
+
+.section3 .container {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.section3 .left {
+    width: 550px;
+}
+
+.section3 .left img {
+    width: 550px;
+    height: 1000px;
+}
+
+.section3 .left .text-box {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+.section3 .left .text-box h2 {
+    line-height: 40px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.section3 .right {}
+
+.section3 .title_menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+.section3 .bestlist {
+    display: flex;
+    align-self: center;
+    gap: 15px;
+}
+
+
+.section3 .right {
+    width: calc(100% -545px);
+    height: 1000px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px 0;
+    box-sizing: border-box;
+    /* 스크롤바 숨기기 
+    -ms-overflow-style: none;   /* IE, Edge */
+    /* scrollbar-width: none;  /* Firefox */
+}
+
+
+.section3 .right .productlist {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.section3 .right .row {
+    display: flex;
+    gap: 20px;
+}
+
+.section3 .right .item {
+    width: 300px;
+    height: 100%;
+}
+
+.section3 .productlist .img-box img {
+    width: 300px;
+    height: 400px;
+    margin-bottom: 20px;
+}
+
+.section3 .img-box .hover {
+    display: none;
+}
+
+.section3 .productlist .text-box {
+    padding-left: 10px;
+}
+
+.section3 .productlist .text-box h5 {
+    margin-bottom: 5px;
+}
+
+.section3 .productlist .text-box .colorbar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.section3 .colorbar .cir {
+    width: 15px;
+    height: 15px;
+    border-radius: 50px;
+}
+
+.section3 .item1 .colorbar .cir1 {
+    background-color: #DAC1AF;
+}
+
+.section3 .item1 .colorbar .cir2 {
+    background-color: #E8E3D9;
+}
+
+.section3 .item1 .colorbar .cir3 {
+    background-color: #4A3D38;
+}
+
+.section3 .item1 .colorbar .cir4 {
+    background-color: #CCC5D8;
+}
+
+.section3 .item1 .colorbar .cir5 {
+    background-color: #000000;
+}
+
+
+.section3 .item2 .colorbar .cir1 {
+    background-color: #F7F4DE;
+}
+
+.section3 .item2 .colorbar .cir2 {
+    background-color: #BCBD9D;
+}
+
+.section3 .item2 .colorbar .cir3 {
+    background-color: #A6B2C8;
+}
+
+.section3 .item2 .colorbar .cir4 {
+    background-color: #919191;
+}
+
+.section3 .item2 .colorbar .cir5 {
+    background-color: #AD9B8B;
+}
+
+.section3 .item2 .colorbar .cir6 {
+    background-color: #503149;
+}
+
+.section3 .item2 .colorbar .cir7 {
+    background-color: #392015;
+}
+
+.section3 .item2 .colorbar .cir8 {
+    background-color: #343850;
+}
+
+.section3 .item2 .colorbar .cir9 {
+    background-color: #131313;
+}
+
+
+.section3 .item3 .colorbar .cir1 {
+    background-color: #F3F2E8;
+}
+
+.section3 .item3 .colorbar .cir2 {
+    background-color: #F6E3E7;
+}
+
+.section3 .item3 .colorbar .cir3 {
+    background-color: #000000;
+}
+
+
+.section3 .item4 .colorbar .cir1 {
+    background-color: #E8E3D6;
+}
+
+.section3 .item4 .colorbar .cir2 {
+    background-color: #000000;
+}
+
+
+
+.section3 .item5 .colorbar .cir1 {
+    background-color: #E2DFD6;
+}
+
+.section3 .item5 .colorbar .cir2 {
+    background-color: #E7E8E1;
+}
+
+.section3 .item5 .colorbar .cir3 {
+    background-color: #E4D3D3;
+}
+
+.section3 .item5 .colorbar .cir4 {
+    background-color: #3E302D;
+}
+
+.section3 .item5 .colorbar .cir5 {
+    background-color: #000000;
+}
+
+
+.section3 .item6 .colorbar .cir1 {
+    background-color: #C6CEC4;
+}
+
+.section3 .item6 .colorbar .cir2 {
+    background-color: #000000;
+}
+
+.section3 .item6 .colorbar .cir3 {
+    background-color: #F5F5F5;
+}
+
+.section3 .item6 .colorbar .cir4 {
+    background-color: #FCEAED;
+}
+
+
+.section3 .item7 .colorbar .cir1 {
+    background-color: #D3B7AB;
+}
+
+.section3 .item7 .colorbar .cir2 {
+    background-color: #B2C1C6;
+}
+
+.section3 .item7 .colorbar .cir3 {
+    background-color: #2B2E32;
+}
+
+.section3 .item7 .colorbar .cir4 {
+    background-color: #D0D7CF;
+}
+
+
+.section3 .item8 .colorbar .cir1 {
+    background-color: #E0D5C5;
+}
+
+.section3 .item8 .colorbar .cir2 {
+    background-color: #514745;
+}
+
+
+/*섹션4 */
+.section4 .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.section4 .item .hover {
+    display: none;
+}
+
+.section4 .item {
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+.section4 .item1 img {
+    height: 100%;
+}
+
+.section4 .item .box {
+    width: 220px;
+    margin: 110px auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.section4 .item .box .lookbtn {
+    border-color: black;
+    color: black;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+
+.section4 .item .box .lookbtn:hover {
+    background-color: black;
+    color: white;
+}
+
+/*섹션5 시그니처 원단*/
+.section5 {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.section5 .container {
+    display: flex;
+}
+
+.section5 .container .right .section-title {
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.section5 .container {
+    width: 100%;
+}
+
+.section5 .container .left .img-group {
+    width: 50%;
+    object-fit: cover;
+}
+
+.section5 .container .slide img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.section5 .cont-group {
+    width: 50%;
+}
+
+.section5 .cont-group .cont {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    margin-top: 90px;
+    padding-left: 100px;
+}
+
+.section5 .slide .btn-group {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.section5 .slide .btn-group .prev {
+    height: 100%;
+    width: 50px;
+}
+
+.section5 .slide .btn-group .prev .line1 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 50%;
+    left: 10px;
+
+}
+
+.section5 .slide .btn-group .prev .line2 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    transform: rotate(-45deg);
+    position: absolute;
+    top: calc(50% - 20px);
+    left: 10px;
+}
+
+
+.section5 .slide .btn-group .next {
+    height: 100%;
+    width: 50px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.section5 .slide .btn-group .next .line1 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    opacity: 0.3;
+    transform: rotate(45deg);
+    position: absolute;
+    top: calc(50% - 20px);
+    right: 10px;
+
+}
+
+.section5 .slide .btn-group .next .line2 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    opacity: 0.3;
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 50%;
+    right: 10px;
+}
+
+.section5 .container .right {
+    width: 50%;
+}
+
+
+.section5 .right .text-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.section5 .right .text-box h3 {
+    color: #666666;
+    font-weight: 500;
+}
+
+.section5 .right .hashtag {
+    display: flex;
+    gap: 10px;
+}
+
+.section5 .right .graph {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section5 .right .graph .bar {
+    width: 366px;
+    height: 7px;
+    background-color: #d9d9d9;
+    border-radius: 40px;
+    padding: 1px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.section5 .right .graph .ablity {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.section5 .right .graph .ablity1 .color1 {
+    width: 366px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity1 .color2 {
+    width: 254px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity1 .color3 {
+    width: 366px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity2 .color1 {
+    width: 366px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity2 .color2 {
+    width: 91px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity2 .color3 {
+    width: 183px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity3 .color1 {
+    width: 366px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity3 .color2 {
+    width: 91px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity3 .color3 {
+    width: 273px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity4 .color1 {
+    width: 183px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity4 .color2 {
+    width: 183px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .graph .ablity4 .color3 {
+    width: 273px;
+    height: 7px;
+    background-color: #515151;
+    border-radius: 40px;
+}
+
+.section5 .right .items-group {
+    display: flex;
+    gap: 20px;
+
+}
+
+.section5 .right .items-group .hover {
+    display: none;
+}
+
+.section5 .right .items-group .items3 {
+    height: 400px;
+    width: 60px;
+    box-sizing: border-box;
+    margin-left: 20px;
+}
+
+.section5 .right .items3 .more_btn {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+}
+
+.section5 .right .items {
+    width: 300px;
+    height: 100%;
+}
+
+.section5 .right .items-group .img-box img {
+    width: 300px;
+    height: 400px;
+    margin-bottom: 20px;
+}
+
+.section5 .right .items-group .text-box {
+    padding-left: 3px;
+}
+
+.section5 .right .items-group .text-box h5 {
+    margin-bottom: 5px;
+}
+
+.section5 .right .items-group .text-box .colorbar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.section5 .right .colorbar .cir {
+    width: 15px;
+    height: 15px;
+    border-radius: 50px;
+}
+
+.section5 .right .items1 .colorbar .cir1 {
+    background-color: #DAC1AF;
+}
+
+/*초기값*/
+.section5 .img {
+    display: none;
+}
+
+.section5 .img:first-child {
+    display: block;
+    opacity: 1;
+}
+
+.section5 .cont {
+    display: none;
+}
+
+.section5 .cont:first-child {
+    display: block;
+    opacity: 1;
+}
+
+/*섹션 6 중간 띠배너*/
+.section6 {
+    margin-bottom: 30px;
+}
+
+/*섹션7 앰버서더 픽*/
+.section7 {
+    display: flex;
+    gap: 100px;
+}
+
+.section7 .container {
+    display: flex;
+    width: 100%;
+}
+
+.section7 .container .right {
+    text-align: center;
+}
+
+.section7 .container .right .section-title {
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.section7 .container .left .img-group {
+    width: 50%;
+    object-fit: cover;
+}
+
+.section7 .container .slide img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.section7 .cont-group {
+    width: 50%;
+
+}
+
+/*여기 확인필요*/
+.section7 .cont-group .cont {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 720px;
+    height: 820px;
+    margin-top: 120px;
+    padding-left: 100px;
+}
+
+.section7 .slide .btn-group {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.section7 .slide .btn-group .pre_ {
+    height: 100%;
+    width: 50px;
+    box-sizing: border-box;
+}
+
+.section7 .slide .btn-group .pre_ .line1 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 50%;
+    left: 10px;
+
+}
+
+.section7 .slide .btn-group .pre_ .line2 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    transform: rotate(-45deg);
+    position: absolute;
+    top: calc(50% - 20px);
+    left: 10px;
+}
+
+
+.section7 .slide .btn-group .nex_ {
+    height: 100%;
+    width: 50px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.section7 .slide .btn-group .nex_ .line1 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    opacity: 0.3;
+    transform: rotate(45deg);
+    position: absolute;
+    top: calc(50% - 20px);
+    right: 10px;
+
+}
+
+.section7 .slide .btn-group .nex_ .line2 {
+    width: 30px;
+    height: 2px;
+    background-color: #999999;
+    opacity: 0.3;
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 50%;
+    right: 10px;
+}
+
+.section7 .container .right {
+    width: 50%;
+}
+
+
+.section7 .right .text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+.section7 .right .hashtag {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.section7 .right .item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section7 .right .item .hover {
+    display: none;
+}
+
+
+.section7 .right .item .img-box img {
+    width: 300px;
+    height: 400px;
+    margin-bottom: 20px;
+}
+
+.section7 .right .item .text-box {
+    padding-left: 3px;
+}
+
+.section7 .right .item .text-box h5 {
+    margin-bottom: 5px;
+}
+
+
+
+/*초기값*/
+.section7 .img {
+    display: none;
+}
+
+.section7 .img:first-child {
+    display: block;
+    opacity: 1;
+}
+
+.section7 .cont {
+    display: none;
+}
+
+.section7 .cont:first-child {
+    display: block;
+    opacity: 1;
+}
